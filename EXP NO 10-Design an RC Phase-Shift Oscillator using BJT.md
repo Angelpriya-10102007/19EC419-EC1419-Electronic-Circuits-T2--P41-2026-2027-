@@ -18,8 +18,9 @@
 
 ## CALCULATION
 
-<img width="2560" height="1203" alt="image" src="https://github.com/user-attachments/assets/65c3176e-5d6a-4721-b98f-40c2ccd0a95b" />
+<img width="2037" height="2420" alt="image" src="https://github.com/user-attachments/assets/95dc2b44-5c8b-4878-a10b-768d21d0d956" />
 
 ## RESULT
 
-<img width="2037" height="2420" alt="image" src="https://github.com/user-attachments/assets/95dc2b44-5c8b-4878-a10b-768d21d0d956" />
+<img width="2560" height="1203" alt="image" src="https://github.com/user-attachments/assets/65c3176e-5d6a-4721-b98f-40c2ccd0a95b" />
+
